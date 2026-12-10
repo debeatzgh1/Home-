@@ -1,4 +1,4 @@
-<!-- Debeatzgh Slim Floating Top Banner -->
+<!-- Debeatzgh Slim Floating Bottom Banner -->
 <div id="debeatzgh-floating-banner" class="dbz-banner" role="region" aria-label="Debeatzgh Announcement">
   <div class="dbz-banner-content">
     <span class="dbz-badge">NEW</span>
@@ -104,7 +104,7 @@
   /* Mobile compact view */
   @media (max-width: 600px) {
     .dbz-banner {
-      top: 8px;
+      bottom: 8px;
       height: 30px;
       padding: 0 10px 0 12px;
     }
