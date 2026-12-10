@@ -224,28 +224,23 @@
 
 <section class="bg-white py-16">
   <div class="max-w-7xl mx-auto px-4">
-    <div class="grid md:grid-cols-3 gap-8">
-      <div onclick="openFrame('https://debeatzgh.wordpress.com/')" class="p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all cursor-pointer">
-        <span class="bg-accent/10 text-accent font-bold px-3 py-1 rounded-lg text-xs">MAIN HUB</span>
-        <h4 class="mt-4 font-heading text-xl font-bold">Central Link Hub</h4>
-        <p class="mt-2 text-gray-600 text-sm">Every tool and platform you need, consolidated in one place.</p>
-      </div>
-      onclick="openFrame('https://debeatzgh1.github.io/--/')" class="p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all cursor-pointer">
+    <div class="grid md:grid-cols-3 gap="p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all cursor-pointer">
+        <span class="bg-accent/10 text-accent font-bold px-3 py-1 rounded hover:shadow-xl hover:-translate-y-2 transition-all cursor-pointer">
         <span class="bg-highlight/10 text-highlight font-bold px-3 py-1 rounded-lg text-xs">RESOURCES</span>
         <h4 class="mt-4 font-heading text-xl font-bold">Digital Tools</h4>
         <p class="mt-2 text-gray-600 text-sm">Access exclusive AI prompts and digital asset libraries.</p>
       </div>
 
-      <div onclick="openFrame('https://debeatzgh1.github.io/Digital-Creator-s-Essential-Guides-Tools/')"w
+      <div onclick="openFrame('https://debeatzgh1.github.io/Digital-Creator-s-Essential-Guides-Tools/')"
            class="p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all cursor-pointer">
         <span class="bg-secondary/10 text-secondary font-bold px-3 py-1 rounded-lg text-xs">STRATEGY</span>
         <h4 class="mt-4 font-heading text-xl font-bold">Side Hustle Guide</h4>
         <p class="mt-2 text-gray-600 text-sm">Step-by-step blueprints for launching your digital business.</p>
       </div>
+
     </div>
   </div>
 </section>
-
 <div class="fixed bottom-6 left-6 flex flex-col gap-3 z-40">
     <button onclick="openFrame('https://debeatzgh.wordpress.com/dkonsult/')" class="bg-accent text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-2xl animate-heartbeat hover:scale-110 active:scale-95 transition">
       ❯
