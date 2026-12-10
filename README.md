@@ -3,7 +3,7 @@
   <div class="dbz-banner-content">
     <span class="dbz-badge">NEW</span>
     <p class="dbz-text">
-      <strong>Debeatzgh Dev:</strong> Build faster with open-source Firebase Front-End Components.
+      <strong>Hi Dev:</strong> Build faster with open-source Firebase Front-End Components.
     </p>
     <a 
       href="https://debeatzgh1.github.io/Digital-Creator-s-Essential-Guides-Tools/" 
@@ -22,7 +22,7 @@
   .dbz-banner {
     position: fixed;
     bottom: 12px;
-    left: 40%;
+    left: 60%;
     transform: translateX(-50%);
     width: calc(90% - 24px);
     max-width: 760px;
@@ -230,8 +230,7 @@
         <h4 class="mt-4 font-heading text-xl font-bold">Central Link Hub</h4>
         <p class="mt-2 text-gray-600 text-sm">Every tool and platform you need, consolidated in one place.</p>
       </div>
-
-      <div onclick="openFrame('https://debeatzgh1.github.io/--/')" class="p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all cursor-pointer">
+      onclick="openFrame('https://debeatzgh1.github.io/--/')" class="p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all cursor-pointer">
         <span class="bg-highlight/10 text-highlight font-bold px-3 py-1 rounded-lg text-xs">RESOURCES</span>
         <h4 class="mt-4 font-heading text-xl font-bold">Digital Tools</h4>
         <p class="mt-2 text-gray-600 text-sm">Access exclusive AI prompts and digital asset libraries.</p>
