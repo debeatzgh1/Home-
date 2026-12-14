@@ -56,10 +56,10 @@
     .dbz-banner {
       position: fixed;
       left: 60%;
-      bottom: 12px;
+      top: 12px;
       z-index: 90;
       width: calc(90% - 24px);
-      max-width: 760px;
+      max-width: 750px;
       height: 34px;
       display: flex;
       align-items: center;
@@ -171,7 +171,7 @@
       </button>
 
       <nav class="hidden gap-8 font-medium md:flex" aria-label="Main navigation">
-        <button type="button" data-frame-url="https://debeatzgh1.github.io/Home-/"
+        <button type="button" data-frame-url="https://debeatzgh.wordpress.com/"
           class="transition hover:text-secondary">Home</button>
         <button type="button" data-frame-url="https://mybrandsonline.blogspot.com/"
           class="transition hover:text-secondary">Products</button>
@@ -234,14 +234,14 @@
             <p class="mt-2 text-sm text-gray-600">Every tool and platform you need, consolidated in one place.</p>
           </button>
 
-          <button type="button" data-frame-url="https://debeatzgh1.github.io/--/"
+          <button type="button" data-frame-url="https://beatzde4.blogspot.com/"
             class="cursor-pointer rounded-2xl border border-gray-100 p-8 text-left shadow-sm transition-all hover:-translate-y-2 hover:shadow-xl">
             <span class="rounded-lg bg-highlight/10 px-3 py-1 text-xs font-bold text-highlight">RESOURCES</span>
             <h2 class="mt-4 font-heading text-xl font-bold">Digital Tools</h2>
             <p class="mt-2 text-sm text-gray-600">Access exclusive AI prompts and digital asset libraries.</p>
           </button>
 
-          <button type="button" data-frame-url="https://debeatzgh1.github.io/Digital-Creator-s-Essential-Guides-Tools/"
+          <button type="button" data-frame-url="https://beatzde4.blogspot.com/"
             class="cursor-pointer rounded-2xl border border-gray-100 p-8 text-left shadow-sm transition-all hover:-translate-y-2 hover:shadow-xl">
             <span class="rounded-lg bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary">STRATEGY</span>
             <h2 class="mt-4 font-heading text-xl font-bold">Side Hustle Guide</h2>
@@ -253,7 +253,7 @@
     </section>
   </main>
 
-  <button type="button" data-frame-url="https://debeatzgh.wordpress.com/dkonsult/"
+  <button type="button" data-frame-url="https://debeatzgh.wordpress.com/"
     class="fixed bottom-6 left-6 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-accent text-2xl text-white shadow-2xl transition active:scale-95 animate-heartbeat hover:scale-110"
     aria-label="Open consultation">
     ❯
@@ -306,7 +306,7 @@
         <strong>Hi Dev:</strong> Build faster with open-source Firebase Front-End Components.
       </p>
       <a
-        href="https://debeatzgh1.github.io/Digital-Creator-s-Essential-Guides-Tools/"
+        href="https://bit.ly/m/Global-Agency-"
         target="_blank"
         rel="noopener noreferrer"
         class="dbz-cta-btn">
