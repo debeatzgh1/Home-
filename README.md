@@ -241,7 +241,7 @@
             <p class="mt-2 text-sm text-gray-600">Access exclusive AI prompts and digital asset libraries.</p>
           </button>
 
-          <button type="button" data-frame-url="https://beatzde4.blogspot.com/"
+          <button type="button" data-frame-url="https://digimartgh.blogspot.com/"
             class="cursor-pointer rounded-2xl border border-gray-100 p-8 text-left shadow-sm transition-all hover:-translate-y-2 hover:shadow-xl">
             <span class="rounded-lg bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary">STRATEGY</span>
             <h2 class="mt-4 font-heading text-xl font-bold">Side Hustle Guide</h2>
