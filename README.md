@@ -306,7 +306,7 @@
         <strong>Hi Dev:</strong> Build faster with open-source Firebase Front-End Components.
       </p>
       <a
-        href="https://bit.ly/m/Global-Agency-"
+        href="https://debeatzgh1.github.io/MB--online-/"
         target="_blank"
         rel="noopener noreferrer"
         class="dbz-cta-btn">
